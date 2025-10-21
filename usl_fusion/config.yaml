@@ -1,0 +1,29 @@
+# USL methodology configuration parameters
+datasets:
+  ais:
+    type: local
+    path: data/ais_sample.parquet
+    format: parquet
+    options: {}
+  rf:
+    type: local
+    path: data/rf_sample.parquet
+    format: parquet
+    options: {}
+  output_base: output
+parameters:
+  delta_hours: 2
+  gap_threshold_minutes: 30
+  h3_resolution: 6
+  alpha: 0.2
+  beta: 0.1
+  lambda_t: 0.05
+  gammas: [0.3, 0.2, 0.2, 0.3]
+  tau_c: 0.6
+  eta: 1.5
+  sigma_parallel_km: 2.0
+  sigma_perpendicular_km: 1.0
+  sigma_dynamic_km: 0.5
+  dbscan_eps_km: 10.0
+  dbscan_min_samples: 2
+  confidence_alphas: [1.2, 0.8, 0.5, 0.3]
